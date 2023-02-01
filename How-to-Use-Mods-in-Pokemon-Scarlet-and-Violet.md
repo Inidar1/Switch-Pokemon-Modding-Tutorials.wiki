@@ -28,7 +28,7 @@ Alternatively, dump the full game with an emulator (right click-->extract data) 
 # 2\. Prepare Trinity Mod Loader
 
 Download the latest release of Trinity Mod Loader here:  
-[Trinity Mod Loader Download](https://gamebanana.com/tools/11366)
+[Trinity Mod Loader Download](https://github.com/pkZukan/gftool)
 
 Extract the files, then add oo2core\_8\_win64.dll to the same folder as TrinityModLoader.exe (the mod loader executable). 
 
