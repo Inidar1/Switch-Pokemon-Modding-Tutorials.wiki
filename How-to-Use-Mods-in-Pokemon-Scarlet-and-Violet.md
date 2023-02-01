@@ -6,7 +6,7 @@ Want to make your own mods? Check out these tutorials:
 [How to Mod Game Mechanics and Config Settings](https://gamebanana.com/tuts/15529)  
 [How to Make Pokemon SV Mods: Trinity Mod Loader](https://gamebanana.com/tuts/15506)
 
-Want more help?   
+Want more help or just want to chat?   
 Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY).
 
 **Note:** Trinity Mod Loader requires the newest [.net framework 6.0 (Microsoft)](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) to run.
