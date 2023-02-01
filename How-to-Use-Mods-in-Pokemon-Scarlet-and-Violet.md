@@ -2,7 +2,7 @@
 
 Trinity Mod Loader is an easy to use tool that lets you combine as many mods as you want into your very own multi-mod for Pokemon Scarlet and Violet. This guide will show you how.
 
-> Want to make your own mods? Check out these tutorials: 
+> Want to make your own mods? Check out these tutorials:  
 > [How to Mod Game Mechanics and Config Settings](https://gamebanana.com/tuts/15529)  
 > [How to Make Pokemon SV Mods: Trinity Mod Loader](https://gamebanana.com/tuts/15506)
 >
