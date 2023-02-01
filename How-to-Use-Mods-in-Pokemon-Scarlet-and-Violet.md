@@ -3,8 +3,8 @@
 Trinity Mod Loader is an easy to use tool that lets you combine as many mods as you want into your very own multi-mod for Pokemon Scarlet and Violet. This guide will show you how.
 
 > Want to make your own mods? Check out these tutorials:  
-> [How to Mod Game Mechanics and Config Settings](https://gamebanana.com/tuts/15529)  
-> [How to Make Pokemon SV Mods: Trinity Mod Loader](https://gamebanana.com/tuts/15506)
+> [How to Mod Game Mechanics and Config Settings](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/How-to-Mod-Game-Mechanics-and-Config-Settings)  
+> [How to Make Pokemon SV Mods: Trinity Mod Loader](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/How-to-Make-Your-Own-Mods-for-Pokemon-Scarlet-and-Violet)
 >
 > Want more help or just want to chat?   
 > **Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY)**
@@ -48,7 +48,7 @@ Open TrinityModLoader.exe. If you extracted the full game in Step 1, point to th
 
 If you got your data.trpfd from a mod instead, select any random folder and then click 'OK' when it tells you "Couldn't find trpfs/trpfd". Then click 'File', choose "Open File Descriptor", and navigate to the data.trpfd file you set aside in Step 1.
 
-When it opens, it will again say "Couldn't find trpfs/trpfd". Click OK, then move to tree view after it finishes loading and Unmark all files highlighted Red. If you used [Faster Battles](https://gamebanana.com/mods/414599), navigate to world\\data\\battle\\battleconfig, right click battleconfig.bin, then select "Unmark for LayeredFS"
+When it opens, it will again say "Couldn't find trpfs/trpfd". Click OK, then move to tree view after it finishes loading and Unmark all files highlighted Red. If you used [Faster Battles](https://www.nexusmods.com/pokemonscarletandviolet/mods/17), navigate to world\\data\\battle\\battleconfig, right click battleconfig.bin, then select "Unmark for LayeredFS"
 
 Finally, create a brand new **EMPTY** folder for Trinity to output your combined multi-mod. Then click ‘File’ again, choose "Set Output Folder", and select the brand new empty folder you just created. **Do not** use a pre-existing folder, create a new one that is completely empty
 
