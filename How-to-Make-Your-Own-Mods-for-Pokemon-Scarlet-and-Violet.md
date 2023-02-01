@@ -129,3 +129,7 @@ Copy romFS folder into `sdcard:\atmosphere\contents\0100A3D008C5C000\`
 Huge thank you to Reisyukaku mv_oripoke for creating this tool and making all of this possible.
 
 And a huge thank you to Jamorhi, VulgrPixel, itskurtly, Omegatron3423, TheSnorlaxBoi, H3roDude, Ænigma, TTiN, Ph30n1xFl4r3, SaintSolo, and Quill for your support -- Legends, all of you.
+
+All my mods and tutorials are always free, but if you want to support my work and get your own shoutout, check out my Patreon or buy me a coffee below:)  
+[Click here for Patreon](https://www.patreon.com/Inidar)  
+[Click here for Ko-Fi](https://ko-fi.com/inidar)
