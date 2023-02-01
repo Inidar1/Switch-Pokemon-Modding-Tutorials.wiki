@@ -121,3 +121,7 @@ Create a new folder in the directory you opened in Step 2 and name it `YourMod`(
 Huge thank you to Reisyukaku and mv\_oripoke for creating this tool and making all of this possible. 
 
 And a huge thank you to Jamorhi, itskurtly, VulgrPixel, Omegatron3423, TheSnorlaxBoi, H3roDude, and Ænigma for your support -- Legends, all of you.
+
+All my mods and tutorials are always free, but if you want to support my work and get your own shoutout, check out my Patreon or buy me a coffee below:)  
+[Click here for Patreon](https://www.patreon.com/Inidar)  
+[Click here for Ko-Fi](https://ko-fi.com/inidar)
