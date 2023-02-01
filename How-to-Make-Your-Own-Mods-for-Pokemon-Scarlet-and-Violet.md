@@ -11,7 +11,7 @@ After making your mod with [Trinity Mod Loader](https://github.com/pkZukan/gftoo
 > [How to Use Mods for Pokemon Scarlet or Violet](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/Trinity-Mod-Loader-Tutorial)
 > 
 > Want more help or just want to chat?   
-> Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY).
+> **Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY)**
 
 ---
 
