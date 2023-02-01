@@ -1,4 +1,4 @@
-Welcome to Inidar's Pokemon Scarlet & Violet Modding Wiki
+Welcome to the Inidar Academy Pokemon Modding Wiki.
 
 This wiki will cover everything you need to know to use or make mods for Pokemon Scarlet, Violet, or Legends Arceus.
 
