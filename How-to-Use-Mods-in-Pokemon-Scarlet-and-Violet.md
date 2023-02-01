@@ -15,7 +15,7 @@ Trinity Mod Loader is an easy to use tool that lets you combine as many mods as 
 
 # 1\. Acquire data.trpfd File
 
-To get this file, download any **up-to-date** mod that includes it -- for example, a STANDALONE version of [Faster Battles](https://gamebanana.com/mods/414599). 
+To get this file, download any **up-to-date** mod that includes it -- for example, a STANDALONE version of [Faster Battles](https://www.nexusmods.com/pokemonscarletandviolet/mods/17). 
 
 Download the mod, extract the zip, then copy the data.trpfd file from the arc folder to any location you choose. You will be using this in step 3.
 
