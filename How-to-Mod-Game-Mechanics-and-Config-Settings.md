@@ -6,9 +6,8 @@ With this converter, you will be able to easily change game mechanics by modifyi
 
 **Link to Tool:** [Flatbuffers BIN Converter](https://www.nexusmods.com/pokemonscarletandviolet/mods/20)
 
-Happy Modding :)
-
-Scripts created by Duckdoom5 and Inidar.
+> Want more help or just want to chat?   
+> Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY).
 
 ---
 
