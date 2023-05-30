@@ -5,13 +5,14 @@ Modding is now possible in Pokemon Scarlet and Violet thanks to Reisyukaku and m
 After making your mod with [Trinity Mod Loader](https://github.com/pkZukan/gftool), it can be distributed as is -- mod users will not need the loader UNLESS they want to combine multiple mods.
 
 > Want to learn how to modify the files you extract with Trinity?  
-> [How to Mod Game Mechanics and Config Settings](ComingSoon)
-> 
+> [How to Mod Game Mechanics and Config Settings](https://github.com/Inidar1/Switch-Pokemon-Modding-Tutorials/wiki/How-to-Mod-Game-Mechanics-and-Config-Settings)  
+>
 > Don't want to make mods from scratch and just want to use existing mods?  
-> [How to Use Mods for Pokemon Scarlet or Violet](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/Trinity-Mod-Loader-Tutorial)
+> [How to Use Mods for Pokemon Scarlet or Violet](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/Trinity-Mod-Loader-Tutorial)  
+> [Video Tutorial: How to Combine Mods for Pokemon Scarlet and Violet](https://www.youtube.com/watch?v=6mGReCOKDtg)
 > 
-> Want more help or just want to chat?   
-> **Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY)**
+>Want more help or just want to chat?    
+>**Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY)**
 
 ---
 
