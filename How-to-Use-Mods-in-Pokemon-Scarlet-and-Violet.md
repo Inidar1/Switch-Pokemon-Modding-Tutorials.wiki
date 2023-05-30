@@ -2,9 +2,11 @@
 
 Trinity Mod Loader is an easy to use tool that lets you combine as many mods as you want into your very own multi-mod for Pokemon Scarlet and Violet. This guide will show you how.
 
-> Want to make your own mods? Check out these tutorials:  
+Prefer video? Check out [How to Combine Mods for Pokemon Scarlet and Violet](https://www.youtube.com/watch?v=6mGReCOKDtg) on Youtube
+
+> Want to make your own mods? Check out these tutorials instead:  
 > [How to Mod Game Mechanics and Config Settings](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/How-to-Mod-Game-Mechanics-and-Config-Settings)  
-> [How to Make Pokemon SV Mods: Trinity Mod Loader](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/How-to-Make-Your-Own-Mods-for-Pokemon-Scarlet-and-Violet)
+> [How to Make Pokemon SV Mods: Trinity Mod Loader](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/How-to-Make-Your-Own-Mods-for-Pokemon-Scarlet-and-Violet)  
 >
 > Want more help or just want to chat?   
 > **Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY)**
