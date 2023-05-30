@@ -6,6 +6,10 @@ With this converter, you will be able to easily change game mechanics by modifyi
 
 **Link to Tool:** [Flatbuffers BIN Converter](https://www.nexusmods.com/pokemonscarletandviolet/mods/20)
 
+> Don't want to make mods from scratch and just want to use existing mods?  
+> [How to Use Mods for Pokemon Scarlet or Violet](https://github.com/Inidar1/Pokemon-Scarlet-Violet-Modding-Tutorials/wiki/Trinity-Mod-Loader-Tutorial)  
+> [Video Tutorial: How to Combine Mods for Pokemon Scarlet and Violet](https://www.youtube.com/watch?v=6mGReCOKDtg)
+>
 > Want more help or just want to chat?   
 > Find me on Discord at [Inidar Academy](https://discord.com/invite/bCkhsSdwSY).
 
